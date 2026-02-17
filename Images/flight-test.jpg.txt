@@ -1,0 +1,2 @@
+# Placeholder for Flight Test Image
+This would contain a photo from the flight testing phase.

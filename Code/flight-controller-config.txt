@@ -1,0 +1,29 @@
+# Flight Controller Configuration
+
+## KK 2.1.5 Settings
+
+### Basic Setup
+- Mode: Quadcopter X
+- Receiver Type: PPM
+- Battery Type: LiPo
+
+### PID Tuning
+- Roll P: 4.5
+- Roll I: 0.02
+- Roll D: 15
+- Pitch P: 4.5
+- Pitch I: 0.02
+- Pitch D: 15
+- Yaw P: 6.0
+- Yaw I: 0.05
+- Yaw D: 0
+
+### ESC Calibration
+- Throttle range: 1000-2000us
+- Motor direction: Clockwise/Counter-clockwise alternating
+
+### Safety Features
+- Low voltage cutoff: 3.3V per cell
+- Failsafe: Return to home or land
+
+Note: These are example values. Adjust based on testing and flight characteristics.
